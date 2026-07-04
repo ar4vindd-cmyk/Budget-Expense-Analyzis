@@ -1,0 +1,1001 @@
+expense_id,date,category,description,amount,payment_method,expense_type,notes
+244,2023-01-01,Transport,Bus,100,UPI,Want,
+972,2023-01-02,Travel,Train Ticket,19880,Credit Card,Need,One-time purchase
+73,2023-01-05,Health,Pharmacy,3910,Debit Card,Need,One-time purchase
+493,2023-01-05,Entertainment,Concert,260,Credit Card,Want,
+904,2023-01-05,Travel,Local Transport,2780,Debit Card,Need,
+394,2023-01-07,Bills,Mobile Recharge,1400,Cash,Want,
+597,2023-01-07,Health,Gym,2400,Debit Card,Want,
+252,2023-01-08,Food,Cafe,470,Credit Card,Need,Regular expense
+64,2023-01-11,Health,Health Checkup,7340,Credit Card,Need,
+159,2023-01-11,Travel,Travel Food,5270,UPI,Need,
+877,2023-01-14,Education,Software,7700,Debit Card,Need,One-time purchase
+401,2023-01-15,Health,Supplements,5490,Credit Card,Need,
+112,2023-01-16,Food,Groceries,950,Net Banking,Want,
+809,2023-01-20,Personal Care,Toiletries,4410,Credit Card,Need,One-time purchase
+298,2023-01-23,Miscellaneous,Emergency Purchase,540,Debit Card,Want,
+400,2023-01-23,Entertainment,Streaming Subscription,1960,Cash,Want,One-time purchase
+623,2023-01-23,Food,Snacks,440,UPI,Need,
+292,2023-01-25,Health,Gym,1900,Debit Card,Want,One-time purchase
+755,2023-01-25,Travel,Local Transport,20100,Credit Card,Need,One-time purchase
+949,2023-01-25,Shopping,Shoes,200,Net Banking,Want,
+310,2023-01-26,Travel,Hotel,3880,Credit Card,Need,One-time purchase
+776,2023-01-26,Education,Workshop,6680,UPI,Need,
+356,2023-01-27,Shopping,Household Items,5690,Net Banking,Want,
+378,2023-01-28,Education,Textbooks,8530,UPI,Want,
+914,2023-01-30,Shopping,Clothes,8630,Credit Card,Need,
+857,2023-02-01,Food,Bakery,1500,UPI,Want,
+283,2023-02-02,Transport,Train,1310,Cash,Need,Regular expense
+913,2023-02-04,Education,Stationery,2540,Debit Card,Need,Regular expense
+513,2023-02-05,Health,Pharmacy,3190,Cash,Need,
+879,2023-02-05,Food,Food Delivery,1140,Cash,Need,
+288,2023-02-06,Personal Care,Skincare,4250,Cash,Want,
+66,2023-02-07,Personal Care,Skincare,4450,Net Banking,Want,One-time purchase
+245,2023-02-08,Food,Snacks,180,UPI,Need,Regular expense
+580,2023-02-10,Personal Care,Haircut,4780,Net Banking,Want,
+256,2023-02-11,Health,Supplements,6330,Cash,Need,
+309,2023-02-15,Food,Restaurant,1980,Net Banking,Need,
+490,2023-02-16,Health,Dental,2530,Debit Card,Need,
+57,2023-02-17,Food,Cafe,1430,Credit Card,Want,
+495,2023-02-17,Health,Doctor Visit,2510,Credit Card,Want,Regular expense
+935,2023-02-18,Personal Care,Haircut,3510,Net Banking,Want,
+203,2023-02-19,Education,Stationery,9540,Debit Card,Want,
+773,2023-02-20,Travel,Hotel,4500,Credit Card,Want,
+548,2023-02-22,Food,Cafe,1820,Cash,Want,One-time purchase
+701,2023-02-23,Personal Care,Toiletries,2510,Cash,Need,One-time purchase
+719,2023-02-24,Shopping,Shoes,2990,Debit Card,Want,
+516,2023-02-25,Personal Care,Toiletries,4960,Credit Card,Need,
+549,2023-02-25,Food,Snacks,880,UPI,Want,
+635,2023-02-26,Entertainment,Movie,1430,Net Banking,Want,
+94,2023-02-27,Education,Stationery,550,Cash,Need,Regular expense
+113,2023-02-27,Shopping,Household Items,4110,UPI,Want,Regular expense
+56,2023-02-28,Personal Care,Grooming,2130,Debit Card,Need,
+727,2023-02-28,Health,Supplements,4260,Debit Card,Need,One-time purchase
+110,2023-03-01,Education,Textbooks,5360,Debit Card,Need,Regular expense
+173,2023-03-01,Transport,Taxi,1120,Cash,Want,One-time purchase
+119,2023-03-04,Personal Care,Skincare,3410,Debit Card,Want,
+175,2023-03-05,Personal Care,Haircut,610,UPI,Need,Regular expense
+886,2023-03-05,Travel,Sightseeing,9790,Cash,Want,
+327,2023-03-08,Miscellaneous,Emergency Purchase,9860,Debit Card,Want,
+457,2023-03-09,Health,Pharmacy,2010,Net Banking,Want,Regular expense
+685,2023-03-09,Miscellaneous,Bank Fee,6480,Debit Card,Need,Regular expense
+133,2023-03-11,Personal Care,Salon,4110,Cash,Want,
+217,2023-03-11,Education,Textbooks,2840,Credit Card,Want,
+141,2023-03-12,Entertainment,Event,3430,Credit Card,Need,
+515,2023-03-14,Travel,Train Ticket,4400,Cash,Need,One-time purchase
+389,2023-03-16,Travel,Hotel,13080,Credit Card,Want,
+463,2023-03-16,Education,Exam Fee,8860,Cash,Need,
+750,2023-03-16,Bills,Mobile Recharge,5180,Credit Card,Want,
+957,2023-03-16,Transport,Fuel,2250,Debit Card,Want,
+53,2023-03-18,Shopping,Household Items,7450,Net Banking,Want,
+821,2023-03-20,Transport,Fuel,1510,UPI,Want,
+247,2023-03-21,Health,Supplements,480,Cash,Need,
+559,2023-03-22,Education,Stationery,5560,Credit Card,Need,
+825,2023-03-26,Health,Gym,2810,Credit Card,Want,
+69,2023-03-27,Miscellaneous,Repair,1710,Debit Card,Want,One-time purchase
+492,2023-03-27,Entertainment,Event,1600,Credit Card,Want,
+743,2023-03-27,Food,Snacks,1950,Debit Card,Need,
+255,2023-03-28,Personal Care,Haircut,4100,Cash,Want,Regular expense
+366,2023-03-28,Entertainment,Games,160,UPI,Need,Regular expense
+512,2023-03-29,Travel,Local Transport,18530,Cash,Want,
+783,2023-03-29,Health,Doctor Visit,1670,Debit Card,Need,Regular expense
+420,2023-03-30,Shopping,Accessories,11420,Cash,Want,
+784,2023-03-30,Education,Online Course,1660,Credit Card,Want,
+452,2023-03-31,Education,Textbooks,3030,Cash,Need,Regular expense
+446,2023-04-01,Education,Software,6940,Net Banking,Want,One-time purchase
+22,2023-04-02,Personal Care,Toiletries,3520,Debit Card,Need,
+67,2023-04-02,Bills,Cloud Storage,5610,Net Banking,Need,One-time purchase
+728,2023-04-03,Food,Restaurant,840,Net Banking,Want,Regular expense
+669,2023-04-04,Education,Online Course,7000,Credit Card,Need,One-time purchase
+128,2023-04-05,Transport,Metro,2680,UPI,Want,
+328,2023-04-05,Food,Snacks,1660,Debit Card,Want,
+183,2023-04-07,Bills,Internet,4480,UPI,Want,One-time purchase
+32,2023-04-09,Travel,Sightseeing,8020,Credit Card,Need,
+11,2023-04-11,Personal Care,Haircut,3770,Net Banking,Want,Regular expense
+216,2023-04-11,Personal Care,Toiletries,4430,Cash,Want,Regular expense
+918,2023-04-11,Health,Doctor Visit,6000,UPI,Need,
+335,2023-04-12,Shopping,Electronics,6150,Net Banking,Need,One-time purchase
+562,2023-04-13,Shopping,Accessories,9910,UPI,Want,One-time purchase
+204,2023-04-15,Bills,Electricity,1630,Debit Card,Need,One-time purchase
+246,2023-04-15,Entertainment,Books,890,Credit Card,Need,
+432,2023-04-17,Transport,Taxi,320,Cash,Want,Regular expense
+109,2023-04-20,Shopping,Gifts,3350,Credit Card,Want,One-time purchase
+145,2023-04-20,Personal Care,Toiletries,1260,Net Banking,Want,Regular expense
+485,2023-04-21,Personal Care,Skincare,1500,UPI,Need,One-time purchase
+657,2023-04-24,Shopping,Household Items,4790,Cash,Want,One-time purchase
+907,2023-04-24,Shopping,Clothes,10910,Debit Card,Need,One-time purchase
+501,2023-04-26,Education,Exam Fee,1540,Net Banking,Need,
+694,2023-04-26,Shopping,Accessories,7000,Debit Card,Need,
+46,2023-04-28,Transport,Taxi,130,Debit Card,Need,
+386,2023-05-02,Shopping,Accessories,1720,UPI,Want,
+897,2023-05-02,Entertainment,Games,2640,UPI,Want,
+989,2023-05-02,Education,Software,2070,Cash,Need,Regular expense
+43,2023-05-04,Health,Dental,2040,UPI,Want,
+572,2023-05-04,Transport,Train,2640,Credit Card,Need,
+107,2023-05-06,Food,Cafe,2070,Debit Card,Need,
+258,2023-05-06,Shopping,Accessories,2260,Net Banking,Want,
+45,2023-05-09,Food,Snacks,2260,Debit Card,Want,
+19,2023-05-12,Education,Stationery,3890,UPI,Need,Regular expense
+330,2023-05-12,Health,Supplements,580,Debit Card,Need,One-time purchase
+901,2023-05-12,Education,Software,500,Cash,Need,
+99,2023-05-13,Personal Care,Grooming,4020,Debit Card,Want,One-time purchase
+667,2023-05-13,Food,Groceries,1740,UPI,Want,
+652,2023-05-14,Miscellaneous,Donation,9970,Credit Card,Need,Regular expense
+975,2023-05-14,Travel,Train Ticket,3460,UPI,Need,
+587,2023-05-15,Personal Care,Salon,3540,Cash,Want,One-time purchase
+878,2023-05-16,Education,Exam Fee,3030,Debit Card,Need,
+237,2023-05-18,Bills,Subscription,5330,Credit Card,Want,Regular expense
+157,2023-05-19,Shopping,Clothes,11000,Debit Card,Need,Regular expense
+78,2023-05-22,Transport,Fuel,1610,Debit Card,Need,
+767,2023-05-22,Bills,Electricity,5700,Credit Card,Need,One-time purchase
+921,2023-05-22,Shopping,Accessories,6210,Cash,Want,
+866,2023-05-23,Food,Cafe,1500,Credit Card,Need,
+687,2023-05-24,Health,Pharmacy,6700,Debit Card,Need,
+910,2023-05-24,Shopping,Shoes,11550,UPI,Want,
+326,2023-05-25,Transport,Train,1930,Net Banking,Want,Regular expense
+589,2023-05-27,Shopping,Accessories,10070,Net Banking,Need,Regular expense
+202,2023-05-28,Miscellaneous,Emergency Purchase,420,Cash,Want,One-time purchase
+350,2023-05-29,Personal Care,Haircut,1670,Debit Card,Need,One-time purchase
+212,2023-05-30,Entertainment,Streaming Subscription,2950,Debit Card,Need,
+639,2023-05-30,Personal Care,Salon,2230,Net Banking,Want,
+27,2023-05-31,Food,Cafe,1700,Debit Card,Need,
+375,2023-06-04,Education,Stationery,2100,Cash,Need,
+758,2023-06-05,Transport,Auto,390,Cash,Want,Regular expense
+284,2023-06-06,Food,Restaurant,2400,UPI,Need,
+724,2023-06-06,Entertainment,Concert,160,Debit Card,Want,Regular expense
+793,2023-06-06,Health,Health Checkup,6500,Cash,Want,
+674,2023-06-08,Travel,Hotel,10410,UPI,Need,Regular expense
+123,2023-06-11,Travel,Local Transport,14460,Net Banking,Need,
+664,2023-06-14,Health,Gym,5060,Net Banking,Want,
+772,2023-06-15,Food,Restaurant,670,Net Banking,Need,
+459,2023-06-18,Food,Bakery,230,UPI,Need,
+250,2023-06-21,Transport,Bus,970,UPI,Need,One-time purchase
+65,2023-06-22,Education,Exam Fee,5690,Debit Card,Need,
+93,2023-06-22,Miscellaneous,Emergency Purchase,7330,Net Banking,Need,
+139,2023-06-23,Education,Textbooks,9690,UPI,Need,One-time purchase
+822,2023-06-23,Transport,Fuel,1790,Net Banking,Need,
+593,2023-06-24,Travel,Flight,16150,Cash,Need,One-time purchase
+617,2023-06-25,Entertainment,Games,610,UPI,Need,
+884,2023-06-25,Transport,Bus,1790,Cash,Need,One-time purchase
+253,2023-06-27,Bills,Cloud Storage,1100,Debit Card,Want,
+146,2023-06-29,Entertainment,Movie,170,Credit Card,Want,One-time purchase
+751,2023-06-29,Health,Supplements,5140,Credit Card,Need,
+296,2023-06-30,Entertainment,Books,1260,Credit Card,Need,
+551,2023-07-01,Food,Food Delivery,80,Debit Card,Need,
+873,2023-07-02,Miscellaneous,Donation,210,UPI,Want,Regular expense
+6,2023-07-03,Personal Care,Grooming,1590,Debit Card,Want,
+147,2023-07-03,Travel,Sightseeing,7610,Cash,Need,
+152,2023-07-03,Travel,Sightseeing,17440,Net Banking,Want,One-time purchase
+818,2023-07-03,Transport,Taxi,590,Credit Card,Need,
+535,2023-07-04,Education,Exam Fee,7510,Credit Card,Need,
+100,2023-07-05,Personal Care,Grooming,3150,Debit Card,Want,
+740,2023-07-05,Travel,Sightseeing,2420,Debit Card,Need,
+887,2023-07-05,Entertainment,Event,3290,Cash,Want,
+142,2023-07-06,Shopping,Gifts,1540,Debit Card,Need,
+238,2023-07-07,Transport,Auto,1450,UPI,Need,One-time purchase
+243,2023-07-10,Miscellaneous,Bank Fee,4180,Net Banking,Need,One-time purchase
+844,2023-07-10,Transport,Auto,110,Credit Card,Need,
+763,2023-07-13,Personal Care,Salon,2870,Debit Card,Want,
+730,2023-07-15,Travel,Train Ticket,1400,Credit Card,Want,Regular expense
+499,2023-07-17,Travel,Flight,19920,UPI,Want,
+555,2023-07-17,Education,Exam Fee,2420,UPI,Need,
+156,2023-07-18,Entertainment,Event,2510,Cash,Want,
+324,2023-07-19,Travel,Sightseeing,16850,Cash,Want,
+4,2023-07-20,Travel,Hotel,20380,Debit Card,Need,Regular expense
+494,2023-07-23,Health,Doctor Visit,3210,Net Banking,Want,Regular expense
+483,2023-07-26,Transport,Fuel,2830,Debit Card,Want,
+381,2023-07-27,Education,Workshop,6410,Debit Card,Want,
+334,2023-07-28,Health,Supplements,3710,Cash,Need,
+186,2023-07-29,Entertainment,Concert,4870,UPI,Want,
+477,2023-08-01,Food,Food Delivery,2480,Cash,Want,Regular expense
+584,2023-08-01,Miscellaneous,Emergency Purchase,6840,Credit Card,Need,
+68,2023-08-03,Transport,Taxi,2010,Debit Card,Want,
+127,2023-08-04,Bills,Mobile Recharge,1820,Net Banking,Want,
+447,2023-08-06,Bills,Internet,1470,Credit Card,Need,
+843,2023-08-10,Food,Snacks,380,Debit Card,Need,
+978,2023-08-10,Personal Care,Salon,680,Debit Card,Need,Regular expense
+917,2023-08-15,Travel,Travel Food,13600,Debit Card,Need,
+988,2023-08-15,Health,Health Checkup,1010,Credit Card,Need,
+508,2023-08-16,Food,Snacks,2140,Credit Card,Need,
+431,2023-08-17,Travel,Train Ticket,20710,Cash,Want,
+790,2023-08-17,Transport,Taxi,1110,Debit Card,Need,
+752,2023-08-19,Health,Gym,6950,UPI,Need,Regular expense
+402,2023-08-21,Personal Care,Skincare,4060,Credit Card,Want,
+498,2023-08-21,Health,Dental,2350,Credit Card,Need,
+806,2023-08-22,Shopping,Gifts,7520,Net Banking,Need,
+796,2023-08-23,Shopping,Clothes,11410,Cash,Need,
+377,2023-08-24,Entertainment,Games,3820,Credit Card,Want,
+467,2023-08-24,Shopping,Clothes,6870,Debit Card,Need,
+140,2023-08-25,Travel,Travel Food,1750,Debit Card,Want,One-time purchase
+827,2023-08-29,Food,Cafe,2460,Debit Card,Want,Regular expense
+480,2023-08-30,Transport,Bus,590,Credit Card,Want,
+1,2023-09-01,Health,Health Checkup,5390,UPI,Need,One-time purchase
+279,2023-09-02,Food,Bakery,1850,UPI,Want,
+373,2023-09-02,Transport,Train,2960,Cash,Want,One-time purchase
+37,2023-09-03,Personal Care,Grooming,4170,Debit Card,Need,
+616,2023-09-03,Transport,Train,280,Credit Card,Need,
+476,2023-09-05,Entertainment,Concert,4910,Credit Card,Want,
+998,2023-09-06,Food,Cafe,1450,Debit Card,Need,
+546,2023-09-07,Personal Care,Grooming,3830,UPI,Need,
+560,2023-09-07,Shopping,Electronics,2410,Debit Card,Want,One-time purchase
+943,2023-09-08,Miscellaneous,Emergency Purchase,3730,Debit Card,Need,
+193,2023-09-09,Health,Supplements,6770,Credit Card,Want,One-time purchase
+176,2023-09-10,Travel,Travel Food,14510,Net Banking,Need,Regular expense
+715,2023-09-10,Entertainment,Movie,2010,Credit Card,Need,Regular expense
+798,2023-09-13,Bills,Water Bill,3220,Debit Card,Want,
+956,2023-09-16,Personal Care,Skincare,1710,Cash,Need,
+201,2023-09-17,Transport,Fuel,1190,UPI,Need,
+891,2023-09-18,Transport,Taxi,1940,Debit Card,Need,
+242,2023-09-21,Education,Exam Fee,4170,UPI,Need,Regular expense
+239,2023-09-23,Entertainment,Concert,4240,Net Banking,Want,
+729,2023-09-24,Health,Supplements,6730,Net Banking,Need,
+500,2023-09-27,Education,Workshop,3360,Net Banking,Want,One-time purchase
+42,2023-09-29,Transport,Train,510,Credit Card,Need,
+317,2023-09-30,Health,Doctor Visit,790,Net Banking,Need,
+525,2023-09-30,Travel,Train Ticket,15160,Credit Card,Need,
+945,2023-10-01,Food,Food Delivery,550,UPI,Want,
+959,2023-10-02,Education,Online Course,6720,Net Banking,Want,One-time purchase
+460,2023-10-03,Entertainment,Games,260,Net Banking,Need,
+745,2023-10-04,Transport,Bus,1890,Cash,Want,
+410,2023-10-06,Shopping,Electronics,2290,Debit Card,Need,
+936,2023-10-07,Bills,Internet,4850,Cash,Want,
+532,2023-10-15,Bills,Subscription,2290,UPI,Need,One-time purchase
+874,2023-10-16,Transport,Metro,1930,Cash,Need,
+185,2023-10-18,Miscellaneous,Other,8150,Debit Card,Want,Regular expense
+12,2023-10-19,Travel,Flight,5290,Credit Card,Want,One-time purchase
+384,2023-10-20,Bills,Electricity,810,UPI,Want,
+909,2023-10-20,Bills,Mobile Recharge,370,Cash,Want,Regular expense
+644,2023-10-21,Transport,Bus,830,Cash,Want,One-time purchase
+403,2023-10-25,Health,Doctor Visit,6100,Net Banking,Need,
+496,2023-10-26,Food,Groceries,330,UPI,Need,One-time purchase
+946,2023-10-26,Travel,Local Transport,9330,UPI,Want,
+20,2023-10-27,Travel,Hotel,4070,UPI,Want,One-time purchase
+675,2023-10-28,Education,Software,8770,Cash,Need,Regular expense
+26,2023-11-01,Personal Care,Skincare,2020,UPI,Need,Regular expense
+442,2023-11-02,Health,Doctor Visit,1170,Net Banking,Want,
+15,2023-11-03,Miscellaneous,Emergency Purchase,8270,Net Banking,Want,
+213,2023-11-03,Entertainment,Books,1390,UPI,Want,
+987,2023-11-04,Shopping,Electronics,4140,Net Banking,Need,
+178,2023-11-05,Travel,Sightseeing,17250,UPI,Need,
+325,2023-11-05,Bills,Mobile Recharge,4470,Debit Card,Want,
+518,2023-11-05,Bills,Subscription,3540,Credit Card,Need,
+700,2023-11-06,Bills,Subscription,3670,UPI,Need,
+74,2023-11-12,Miscellaneous,Other,2590,Cash,Need,
+838,2023-11-12,Miscellaneous,Repair,9400,Debit Card,Need,Regular expense
+267,2023-11-13,Food,Bakery,800,Cash,Want,
+753,2023-11-15,Miscellaneous,Bank Fee,4220,Debit Card,Need,
+92,2023-11-16,Health,Doctor Visit,4890,Cash,Need,
+453,2023-11-16,Transport,Fuel,2800,Cash,Want,Regular expense
+985,2023-11-16,Shopping,Accessories,5060,Net Banking,Want,One-time purchase
+118,2023-11-20,Transport,Taxi,1060,Credit Card,Need,Regular expense
+840,2023-11-20,Transport,Bus,1350,Net Banking,Want,One-time purchase
+924,2023-11-20,Entertainment,Concert,520,Credit Card,Want,Regular expense
+115,2023-11-21,Personal Care,Salon,3790,Credit Card,Want,
+430,2023-11-22,Health,Gym,6590,Debit Card,Want,
+466,2023-11-27,Transport,Taxi,270,Credit Card,Want,Regular expense
+707,2023-11-30,Health,Supplements,7460,Credit Card,Need,
+336,2023-12-03,Transport,Metro,2600,Net Banking,Need,
+962,2023-12-03,Education,Textbooks,3440,Debit Card,Want,
+660,2023-12-04,Personal Care,Grooming,4870,Debit Card,Need,One-time purchase
+376,2023-12-05,Education,Exam Fee,1490,Net Banking,Want,Regular expense
+314,2023-12-06,Entertainment,Movie,2310,Credit Card,Want,Regular expense
+398,2023-12-06,Miscellaneous,Other,930,Credit Card,Need,
+764,2023-12-06,Miscellaneous,Bank Fee,550,UPI,Want,One-time purchase
+276,2023-12-07,Shopping,Shoes,11330,Credit Card,Want,One-time purchase
+948,2023-12-07,Education,Workshop,5460,Credit Card,Need,
+144,2023-12-10,Personal Care,Grooming,3080,Net Banking,Need,Regular expense
+162,2023-12-11,Transport,Metro,2820,UPI,Need,
+149,2023-12-12,Travel,Hotel,1070,Debit Card,Need,
+588,2023-12-12,Personal Care,Toiletries,2250,Cash,Need,
+663,2023-12-12,Food,Groceries,1800,Cash,Want,One-time purchase
+632,2023-12-14,Entertainment,Books,4130,Cash,Want,
+944,2023-12-14,Food,Cafe,2070,Debit Card,Need,Regular expense
+872,2023-12-15,Education,Online Course,1160,Net Banking,Want,Regular expense
+367,2023-12-16,Shopping,Household Items,1310,Cash,Want,Regular expense
+894,2023-12-16,Miscellaneous,Emergency Purchase,6420,Cash,Want,
+941,2023-12-16,Entertainment,Movie,4070,Debit Card,Need,
+323,2023-12-17,Health,Supplements,3430,Credit Card,Need,Regular expense
+731,2023-12-20,Transport,Fuel,780,Debit Card,Need,Regular expense
+961,2023-12-20,Entertainment,Event,460,UPI,Want,
+379,2023-12-21,Personal Care,Skincare,1680,Cash,Need,
+576,2023-12-22,Travel,Hotel,24240,Cash,Want,
+266,2023-12-23,Food,Food Delivery,1920,Cash,Want,
+290,2023-12-25,Entertainment,Event,4240,Net Banking,Want,
+586,2023-12-25,Entertainment,Movie,1550,UPI,Want,
+590,2023-12-25,Travel,Hotel,4090,UPI,Want,Regular expense
+151,2023-12-26,Travel,Travel Food,5020,Cash,Need,Regular expense
+862,2023-12-29,Shopping,Electronics,3890,Credit Card,Want,
+697,2023-12-31,Travel,Local Transport,14510,UPI,Want,
+603,2024-01-02,Personal Care,Skincare,810,Cash,Want,One-time purchase
+610,2024-01-02,Food,Snacks,1140,Debit Card,Need,Regular expense
+765,2024-01-03,Entertainment,Event,2910,Net Banking,Want,Regular expense
+343,2024-01-07,Personal Care,Toiletries,1750,Credit Card,Need,One-time purchase
+868,2024-01-08,Miscellaneous,Other,9010,Net Banking,Need,
+927,2024-01-08,Food,Snacks,1150,Debit Card,Need,Regular expense
+592,2024-01-12,Miscellaneous,Repair,3880,Credit Card,Need,One-time purchase
+982,2024-01-12,Shopping,Shoes,1810,Cash,Need,
+475,2024-01-15,Education,Exam Fee,1730,UPI,Want,
+433,2024-01-16,Travel,Travel Food,19230,Cash,Want,Regular expense
+760,2024-01-18,Transport,Taxi,60,Net Banking,Need,One-time purchase
+601,2024-01-20,Personal Care,Skincare,1150,Cash,Need,Regular expense
+681,2024-01-21,Education,Textbooks,3250,UPI,Want,
+502,2024-01-22,Transport,Taxi,2960,UPI,Need,
+928,2024-01-24,Personal Care,Skincare,4010,UPI,Want,
+207,2024-01-28,Education,Workshop,4830,Net Banking,Need,
+405,2024-01-29,Food,Food Delivery,70,Net Banking,Need,One-time purchase
+138,2024-02-07,Food,Cafe,1970,Cash,Want,
+596,2024-02-07,Shopping,Gifts,5730,Debit Card,Want,
+852,2024-02-07,Education,Workshop,7930,UPI,Need,One-time purchase
+331,2024-02-10,Travel,Travel Food,3230,Net Banking,Want,One-time purchase
+867,2024-02-10,Entertainment,Books,2480,Credit Card,Want,
+465,2024-02-11,Entertainment,Streaming Subscription,2130,UPI,Need,
+658,2024-02-12,Personal Care,Toiletries,690,Debit Card,Need,
+114,2024-02-13,Shopping,Shoes,4800,Credit Card,Need,
+976,2024-02-13,Shopping,Accessories,3210,Net Banking,Want,One-time purchase
+16,2024-02-14,Education,Workshop,5070,Credit Card,Want,Regular expense
+980,2024-02-19,Entertainment,Concert,4880,Debit Card,Need,Regular expense
+761,2024-02-22,Entertainment,Games,770,Cash,Need,One-time purchase
+656,2024-02-23,Entertainment,Streaming Subscription,1400,Debit Card,Need,Regular expense
+542,2024-02-24,Health,Doctor Visit,7610,Debit Card,Need,Regular expense
+199,2024-02-27,Entertainment,Movie,490,Cash,Need,
+472,2024-02-29,Shopping,Electronics,10570,Net Banking,Need,
+788,2024-02-29,Shopping,Accessories,8330,Net Banking,Want,
+931,2024-02-29,Travel,Flight,1770,Debit Card,Need,One-time purchase
+218,2024-03-01,Education,Online Course,2740,Credit Card,Need,Regular expense
+228,2024-03-01,Education,Textbooks,4810,UPI,Need,
+519,2024-03-03,Food,Cafe,320,Credit Card,Need,Regular expense
+116,2024-03-04,Education,Workshop,7660,Credit Card,Want,
+347,2024-03-04,Entertainment,Movie,2480,Net Banking,Need,
+104,2024-03-08,Education,Workshop,5100,Cash,Want,
+117,2024-03-08,Entertainment,Movie,3970,UPI,Want,One-time purchase
+380,2024-03-09,Entertainment,Concert,3050,UPI,Need,One-time purchase
+780,2024-03-11,Health,Pharmacy,7620,Cash,Want,
+853,2024-03-12,Bills,Electricity,3870,Credit Card,Want,
+371,2024-03-13,Personal Care,Skincare,810,Credit Card,Need,Regular expense
+441,2024-03-18,Miscellaneous,Emergency Purchase,9150,Debit Card,Want,
+318,2024-03-19,Shopping,Clothes,2800,Credit Card,Want,One-time purchase
+345,2024-03-19,Health,Supplements,3850,UPI,Want,One-time purchase
+427,2024-03-20,Shopping,Clothes,8700,Net Banking,Want,
+836,2024-03-21,Travel,Hotel,12530,Debit Card,Need,
+855,2024-03-24,Education,Stationery,9830,UPI,Need,
+299,2024-03-26,Entertainment,Games,2700,Credit Card,Need,Regular expense
+320,2024-03-26,Personal Care,Skincare,4040,UPI,Need,One-time purchase
+970,2024-03-26,Personal Care,Salon,1530,Net Banking,Need,
+338,2024-03-28,Travel,Sightseeing,9730,Cash,Want,One-time purchase
+958,2024-03-28,Transport,Train,2310,Cash,Want,
+348,2024-03-30,Food,Snacks,750,Credit Card,Want,Regular expense
+650,2024-03-31,Transport,Metro,1580,Credit Card,Want,One-time purchase
+24,2024-04-01,Travel,Travel Food,5670,Net Banking,Want,
+906,2024-04-07,Transport,Bus,2080,Debit Card,Want,
+703,2024-04-09,Education,Textbooks,1360,Cash,Want,
+289,2024-04-10,Health,Doctor Visit,7640,UPI,Need,
+875,2024-04-10,Bills,Cloud Storage,4350,Debit Card,Need,
+885,2024-04-13,Food,Groceries,1560,Cash,Need,
+429,2024-04-17,Bills,Cloud Storage,3690,UPI,Need,Regular expense
+38,2024-04-18,Food,Groceries,2290,Credit Card,Want,Regular expense
+631,2024-04-21,Education,Exam Fee,5280,Net Banking,Need,
+271,2024-04-22,Entertainment,Event,3300,Cash,Want,
+423,2024-04-22,Bills,Water Bill,4080,Cash,Need,
+177,2024-04-26,Health,Gym,180,UPI,Need,
+425,2024-04-26,Entertainment,Movie,2530,Net Banking,Need,
+723,2024-04-27,Transport,Taxi,380,Net Banking,Want,
+393,2024-04-28,Personal Care,Toiletries,1160,UPI,Want,One-time purchase
+462,2024-04-28,Travel,Local Transport,6840,Net Banking,Want,
+130,2024-05-03,Personal Care,Toiletries,2240,UPI,Want,
+759,2024-05-04,Bills,Mobile Recharge,4650,Cash,Want,
+826,2024-05-04,Health,Gym,5590,Net Banking,Need,
+55,2024-05-05,Bills,Water Bill,2340,Cash,Need,One-time purchase
+251,2024-05-07,Food,Groceries,2220,Debit Card,Need,
+615,2024-05-07,Transport,Fuel,500,Credit Card,Want,One-time purchase
+880,2024-05-08,Education,Textbooks,7990,Debit Card,Need,Regular expense
+60,2024-05-12,Travel,Hotel,9380,Net Banking,Need,Regular expense
+302,2024-05-14,Travel,Flight,1390,Debit Card,Want,One-time purchase
+692,2024-05-14,Miscellaneous,Emergency Purchase,3120,Net Banking,Need,One-time purchase
+303,2024-05-15,Shopping,Accessories,8160,UPI,Want,
+787,2024-05-22,Entertainment,Movie,3800,Cash,Need,One-time purchase
+306,2024-05-24,Miscellaneous,Emergency Purchase,1800,Cash,Need,One-time purchase
+569,2024-05-27,Personal Care,Haircut,1110,Cash,Want,One-time purchase
+161,2024-05-28,Travel,Sightseeing,17110,Credit Card,Want,
+287,2024-05-28,Transport,Metro,1100,Debit Card,Need,One-time purchase
+608,2024-05-28,Entertainment,Games,2850,Cash,Need,One-time purchase
+13,2024-05-29,Personal Care,Salon,3520,Debit Card,Want,Regular expense
+196,2024-05-29,Travel,Hotel,15050,Credit Card,Want,
+469,2024-05-29,Bills,Electricity,4660,Credit Card,Need,
+5,2024-05-30,Health,Gym,4000,Net Banking,Need,
+158,2024-05-31,Food,Snacks,1600,Debit Card,Need,Regular expense
+651,2024-05-31,Shopping,Electronics,1540,Debit Card,Need,One-time purchase
+736,2024-06-01,Bills,Internet,4760,Credit Card,Want,
+621,2024-06-02,Entertainment,Games,3130,Net Banking,Want,
+526,2024-06-03,Miscellaneous,Emergency Purchase,8920,UPI,Need,
+622,2024-06-03,Bills,Electricity,2520,Credit Card,Need,
+999,2024-06-03,Entertainment,Games,2260,Debit Card,Want,
+301,2024-06-05,Education,Stationery,8580,Net Banking,Want,
+634,2024-06-05,Education,Textbooks,2170,Cash,Want,
+295,2024-06-06,Travel,Local Transport,16720,UPI,Want,Regular expense
+828,2024-06-09,Shopping,Gifts,4800,Cash,Need,
+424,2024-06-10,Bills,Mobile Recharge,5820,UPI,Need,One-time purchase
+451,2024-06-10,Entertainment,Concert,530,Net Banking,Want,Regular expense
+611,2024-06-10,Bills,Mobile Recharge,3120,Net Banking,Want,
+594,2024-06-12,Transport,Train,1670,Debit Card,Want,
+563,2024-06-14,Transport,Auto,2190,Net Banking,Want,One-time purchase
+261,2024-06-16,Personal Care,Toiletries,380,Credit Card,Want,
+190,2024-06-17,Entertainment,Event,4870,Net Banking,Want,
+774,2024-06-17,Travel,Flight,17870,Credit Card,Need,
+577,2024-06-18,Entertainment,Event,970,Net Banking,Want,One-time purchase
+695,2024-06-18,Health,Dental,1180,Debit Card,Want,Regular expense
+837,2024-06-18,Health,Gym,520,Credit Card,Want,
+455,2024-06-19,Personal Care,Haircut,380,Cash,Want,
+450,2024-06-20,Health,Doctor Visit,1510,Cash,Want,
+529,2024-06-22,Shopping,Electronics,2620,Net Banking,Want,Regular expense
+59,2024-06-27,Health,Dental,5470,Debit Card,Need,
+240,2024-06-27,Miscellaneous,Bank Fee,180,Debit Card,Need,One-time purchase
+832,2024-06-28,Health,Supplements,5030,Credit Card,Need,One-time purchase
+83,2024-06-29,Travel,Train Ticket,6250,Net Banking,Want,
+264,2024-06-29,Transport,Fuel,840,Credit Card,Want,
+421,2024-06-30,Travel,Train Ticket,4440,Debit Card,Want,Regular expense
+955,2024-06-30,Entertainment,Event,2640,Cash,Want,Regular expense
+108,2024-07-01,Personal Care,Toiletries,750,Credit Card,Need,
+585,2024-07-01,Miscellaneous,Other,3580,UPI,Need,
+234,2024-07-02,Shopping,Clothes,9620,Cash,Need,
+847,2024-07-04,Food,Snacks,2160,UPI,Want,
+933,2024-07-04,Bills,Subscription,430,Credit Card,Need,
+281,2024-07-07,Entertainment,Games,3320,Debit Card,Need,Regular expense
+571,2024-07-07,Travel,Local Transport,22320,Credit Card,Need,
+996,2024-07-09,Food,Snacks,1790,Cash,Want,
+607,2024-07-10,Travel,Travel Food,2120,Net Banking,Want,
+321,2024-07-13,Travel,Hotel,15510,UPI,Need,One-time purchase
+511,2024-07-13,Miscellaneous,Repair,3420,Cash,Want,
+573,2024-07-13,Transport,Train,2400,Debit Card,Need,One-time purchase
+98,2024-07-14,Personal Care,Salon,1650,Cash,Need,Regular expense
+241,2024-07-14,Travel,Train Ticket,19130,Net Banking,Need,One-time purchase
+407,2024-07-14,Education,Exam Fee,1720,Credit Card,Want,
+591,2024-07-19,Education,Stationery,8020,Debit Card,Need,
+823,2024-07-19,Food,Food Delivery,1840,Debit Card,Need,
+355,2024-07-26,Bills,Cloud Storage,3130,UPI,Need,
+686,2024-07-26,Transport,Bus,1020,Net Banking,Want,
+795,2024-07-26,Food,Snacks,320,Net Banking,Need,
+919,2024-07-27,Health,Supplements,3380,Debit Card,Want,
+372,2024-07-28,Health,Pharmacy,7630,Debit Card,Need,
+536,2024-07-29,Entertainment,Event,4200,Net Banking,Want,One-time purchase
+800,2024-08-02,Travel,Train Ticket,12700,Debit Card,Want,One-time purchase
+396,2024-08-03,Travel,Train Ticket,12920,Debit Card,Need,One-time purchase
+613,2024-08-03,Bills,Mobile Recharge,4330,Debit Card,Want,
+797,2024-08-03,Food,Cafe,1760,Cash,Need,Regular expense
+329,2024-08-05,Personal Care,Haircut,100,UPI,Need,
+456,2024-08-05,Travel,Travel Food,18740,Debit Card,Need,
+70,2024-08-07,Health,Doctor Visit,4120,Cash,Need,One-time purchase
+805,2024-08-07,Food,Snacks,1700,Net Banking,Need,
+143,2024-08-10,Miscellaneous,Donation,4870,Debit Card,Need,One-time purchase
+346,2024-08-10,Shopping,Accessories,8100,Net Banking,Need,
+922,2024-08-11,Transport,Fuel,2040,Cash,Need,One-time purchase
+419,2024-08-15,Shopping,Shoes,8160,Debit Card,Want,Regular expense
+849,2024-08-15,Miscellaneous,Emergency Purchase,3030,Debit Card,Want,
+316,2024-08-16,Education,Stationery,6670,Net Banking,Want,Regular expense
+409,2024-08-16,Transport,Fuel,820,Credit Card,Need,
+236,2024-08-17,Transport,Auto,250,Debit Card,Want,
+382,2024-08-21,Transport,Train,2760,Credit Card,Want,
+489,2024-08-22,Food,Cafe,1890,Net Banking,Need,One-time purchase
+665,2024-08-23,Shopping,Clothes,480,Cash,Want,Regular expense
+648,2024-08-24,Miscellaneous,Donation,3140,Credit Card,Want,
+163,2024-08-26,Bills,Internet,3430,Cash,Need,
+124,2024-08-30,Food,Groceries,1560,UPI,Need,One-time purchase
+600,2024-08-30,Education,Exam Fee,8120,Credit Card,Want,
+51,2024-08-31,Bills,Electricity,300,Net Banking,Want,
+270,2024-09-03,Transport,Train,630,Credit Card,Need,
+541,2024-09-06,Miscellaneous,Bank Fee,7910,UPI,Want,
+76,2024-09-09,Transport,Train,2440,Credit Card,Need,One-time purchase
+599,2024-09-09,Transport,Taxi,1410,Cash,Need,
+486,2024-09-10,Entertainment,Event,3120,Debit Card,Need,
+846,2024-09-11,Education,Textbooks,6620,Cash,Want,
+556,2024-09-13,Education,Online Course,6530,Cash,Need,
+35,2024-09-16,Shopping,Electronics,3770,Debit Card,Want,Regular expense
+568,2024-09-19,Bills,Mobile Recharge,5870,Debit Card,Want,
+129,2024-09-20,Travel,Flight,13490,Credit Card,Need,Regular expense
+991,2024-09-20,Food,Cafe,1060,Net Banking,Want,Regular expense
+235,2024-09-24,Miscellaneous,Emergency Purchase,4820,Credit Card,Need,
+628,2024-09-24,Shopping,Clothes,10400,Credit Card,Want,
+641,2024-09-25,Miscellaneous,Repair,4510,Debit Card,Need,One-time purchase
+609,2024-09-27,Transport,Fuel,1610,Debit Card,Need,
+813,2024-09-27,Food,Restaurant,2120,Debit Card,Want,
+627,2024-09-28,Personal Care,Haircut,2510,Credit Card,Need,
+734,2024-09-29,Travel,Flight,21480,UPI,Want,Regular expense
+63,2024-10-01,Entertainment,Games,3310,Credit Card,Need,Regular expense
+23,2024-10-03,Miscellaneous,Other,7920,Credit Card,Need,One-time purchase
+640,2024-10-03,Health,Doctor Visit,7770,Credit Card,Need,
+746,2024-10-03,Shopping,Gifts,5130,UPI,Need,Regular expense
+352,2024-10-05,Bills,Internet,1170,Debit Card,Need,One-time purchase
+58,2024-10-06,Shopping,Gifts,2030,Cash,Need,One-time purchase
+72,2024-10-06,Personal Care,Skincare,930,UPI,Need,One-time purchase
+679,2024-10-06,Shopping,Electronics,1960,Cash,Need,
+221,2024-10-07,Entertainment,Movie,3300,Debit Card,Need,
+48,2024-10-09,Miscellaneous,Repair,6130,Credit Card,Want,
+219,2024-10-09,Education,Exam Fee,1440,UPI,Need,
+903,2024-10-09,Health,Supplements,4490,Debit Card,Want,
+812,2024-10-10,Health,Gym,4070,Debit Card,Want,Regular expense
+233,2024-10-11,Entertainment,Event,4640,Debit Card,Need,
+777,2024-10-11,Personal Care,Skincare,2640,Debit Card,Need,
+426,2024-10-15,Education,Online Course,6930,Debit Card,Need,
+722,2024-10-15,Travel,Flight,8710,Net Banking,Want,
+710,2024-10-16,Transport,Fuel,2480,Credit Card,Want,
+208,2024-10-20,Shopping,Gifts,6240,UPI,Need,
+693,2024-10-21,Travel,Flight,24100,Debit Card,Want,Regular expense
+824,2024-10-23,Miscellaneous,Repair,3300,Credit Card,Want,
+598,2024-10-25,Entertainment,Movie,3990,Cash,Need,
+479,2024-10-26,Entertainment,Movie,3160,Debit Card,Want,
+79,2024-10-27,Bills,Subscription,5850,Debit Card,Want,Regular expense
+293,2024-10-27,Education,Workshop,1650,Debit Card,Need,Regular expense
+395,2024-10-27,Entertainment,Concert,1690,Net Banking,Need,
+865,2024-10-28,Miscellaneous,Donation,9770,Debit Card,Need,
+567,2024-10-29,Miscellaneous,Other,8310,Credit Card,Want,One-time purchase
+90,2024-10-30,Food,Restaurant,2070,Credit Card,Want,One-time purchase
+340,2024-10-30,Education,Textbooks,2850,Credit Card,Want,
+570,2024-10-31,Entertainment,Books,680,Cash,Want,
+947,2024-11-02,Travel,Local Transport,5180,Debit Card,Want,Regular expense
+390,2024-11-03,Travel,Flight,7240,Cash,Want,One-time purchase
+474,2024-11-03,Transport,Bus,260,Cash,Want,One-time purchase
+262,2024-11-06,Transport,Fuel,2570,Credit Card,Need,
+521,2024-11-06,Transport,Auto,2270,UPI,Need,
+198,2024-11-08,Bills,Electricity,4030,Debit Card,Want,
+84,2024-11-10,Shopping,Household Items,2720,Debit Card,Want,One-time purchase
+649,2024-11-10,Personal Care,Skincare,990,Debit Card,Need,Regular expense
+357,2024-11-11,Personal Care,Haircut,4240,Cash,Want,Regular expense
+531,2024-11-12,Entertainment,Books,1800,Net Banking,Need,
+277,2024-11-15,Entertainment,Concert,1230,Cash,Want,
+668,2024-11-16,Personal Care,Toiletries,3550,Credit Card,Need,
+86,2024-11-20,Transport,Auto,2550,Net Banking,Need,Regular expense
+757,2024-11-20,Entertainment,Concert,1820,Debit Card,Want,
+333,2024-11-21,Education,Exam Fee,3260,Credit Card,Need,
+882,2024-11-22,Travel,Train Ticket,24240,Net Banking,Want,
+282,2024-11-24,Personal Care,Toiletries,280,Net Banking,Want,One-time purchase
+361,2024-11-25,Bills,Cloud Storage,210,Debit Card,Want,
+808,2024-11-25,Personal Care,Skincare,1630,Net Banking,Want,
+101,2024-11-26,Health,Doctor Visit,940,Net Banking,Need,
+718,2024-11-26,Transport,Taxi,2330,Cash,Need,
+211,2024-11-27,Education,Online Course,3200,Net Banking,Need,One-time purchase
+297,2024-11-28,Food,Cafe,1520,Credit Card,Want,Regular expense
+368,2024-11-28,Food,Cafe,1400,UPI,Want,Regular expense
+533,2024-11-28,Transport,Auto,370,Credit Card,Need,
+95,2024-11-29,Health,Gym,3400,Net Banking,Want,
+816,2024-11-29,Health,Doctor Visit,1170,Cash,Need,One-time purchase
+566,2024-11-30,Transport,Bus,130,Debit Card,Want,Regular expense
+224,2024-12-01,Health,Doctor Visit,5690,Debit Card,Want,Regular expense
+799,2024-12-01,Entertainment,Games,1300,Cash,Want,One-time purchase
+940,2024-12-01,Personal Care,Toiletries,4120,Net Banking,Want,
+415,2024-12-02,Travel,Hotel,16220,UPI,Need,Regular expense
+606,2024-12-02,Miscellaneous,Donation,7860,Net Banking,Want,
+392,2024-12-03,Education,Software,8330,UPI,Need,
+690,2024-12-03,Health,Doctor Visit,6930,Credit Card,Want,
+706,2024-12-04,Bills,Electricity,3860,Debit Card,Want,
+625,2024-12-07,Food,Groceries,1940,Credit Card,Need,
+835,2024-12-07,Shopping,Household Items,1280,UPI,Need,
+908,2024-12-07,Shopping,Shoes,6850,UPI,Need,One-time purchase
+953,2024-12-08,Transport,Auto,560,Cash,Want,
+388,2024-12-09,Transport,Auto,2630,Cash,Need,
+180,2024-12-10,Entertainment,Games,2370,Credit Card,Need,One-time purchase
+655,2024-12-10,Health,Dental,4400,Cash,Need,Regular expense
+166,2024-12-12,Travel,Flight,7490,Net Banking,Want,
+444,2024-12-14,Transport,Auto,250,Debit Card,Want,
+484,2024-12-14,Personal Care,Toiletries,3340,UPI,Want,Regular expense
+712,2024-12-15,Entertainment,Books,2550,Credit Card,Need,
+779,2024-12-16,Bills,Cloud Storage,4590,Credit Card,Want,One-time purchase
+893,2024-12-16,Transport,Train,2930,Debit Card,Need,
+354,2024-12-17,Bills,Cloud Storage,5540,UPI,Want,
+81,2024-12-18,Bills,Subscription,4000,Cash,Need,Regular expense
+285,2024-12-19,Food,Restaurant,320,Debit Card,Need,
+618,2024-12-21,Education,Software,8640,Debit Card,Want,One-time purchase
+87,2024-12-22,Health,Pharmacy,4240,Cash,Need,
+786,2024-12-24,Food,Cafe,700,Net Banking,Need,
+810,2024-12-24,Travel,Sightseeing,1560,Cash,Need,
+741,2024-12-26,Bills,Subscription,2510,Net Banking,Need,
+227,2024-12-29,Transport,Train,620,Cash,Want,
+153,2024-12-30,Transport,Auto,120,Debit Card,Need,
+191,2025-01-02,Personal Care,Toiletries,4970,Debit Card,Want,
+223,2025-01-02,Miscellaneous,Emergency Purchase,9630,Credit Card,Want,
+438,2025-01-03,Miscellaneous,Donation,510,Debit Card,Want,
+683,2025-01-04,Education,Online Course,3930,Cash,Want,
+815,2025-01-04,Travel,Flight,7030,UPI,Want,Regular expense
+842,2025-01-04,Travel,Hotel,310,Cash,Want,Regular expense
+900,2025-01-04,Shopping,Clothes,1270,Cash,Want,
+61,2025-01-07,Entertainment,Books,4340,Debit Card,Want,
+538,2025-01-07,Health,Gym,5780,Net Banking,Want,One-time purchase
+859,2025-01-07,Miscellaneous,Bank Fee,7640,Net Banking,Want,
+937,2025-01-07,Food,Cafe,2500,Net Banking,Want,
+353,2025-01-09,Education,Workshop,4220,UPI,Need,Regular expense
+711,2025-01-12,Bills,Electricity,360,UPI,Need,One-time purchase
+968,2025-01-15,Food,Bakery,640,Debit Card,Need,
+673,2025-01-16,Miscellaneous,Other,8030,UPI,Need,
+965,2025-01-20,Health,Doctor Visit,2780,Net Banking,Want,
+200,2025-01-21,Miscellaneous,Other,4720,UPI,Need,
+210,2025-01-21,Miscellaneous,Donation,2880,Net Banking,Need,
+232,2025-01-23,Entertainment,Books,2880,Net Banking,Want,
+259,2025-01-23,Personal Care,Haircut,790,Net Banking,Need,
+286,2025-01-23,Transport,Bus,1410,Net Banking,Need,One-time purchase
+136,2025-01-24,Entertainment,Books,480,Net Banking,Need,Regular expense
+91,2025-01-26,Transport,Metro,980,Net Banking,Need,
+342,2025-01-26,Health,Health Checkup,3770,Credit Card,Need,
+654,2025-01-26,Bills,Electricity,2400,Cash,Want,
+709,2025-01-30,Food,Restaurant,2210,Net Banking,Need,
+458,2025-01-31,Travel,Train Ticket,21050,Net Banking,Want,One-time purchase
+322,2025-02-04,Shopping,Household Items,3900,UPI,Want,
+895,2025-02-04,Transport,Metro,2050,UPI,Need,
+938,2025-02-04,Food,Food Delivery,2500,Credit Card,Want,
+49,2025-02-05,Personal Care,Toiletries,2090,Debit Card,Want,
+62,2025-02-06,Health,Supplements,6670,Credit Card,Want,One-time purchase
+168,2025-02-07,Travel,Sightseeing,2720,Net Banking,Want,
+194,2025-02-09,Transport,Train,2220,Credit Card,Want,One-time purchase
+629,2025-02-10,Health,Gym,5230,Cash,Want,
+154,2025-02-11,Entertainment,Concert,3140,Net Banking,Need,
+195,2025-02-11,Health,Pharmacy,7930,Debit Card,Want,
+517,2025-02-14,Entertainment,Concert,4360,Debit Card,Want,Regular expense
+762,2025-02-14,Travel,Hotel,19530,Debit Card,Want,
+854,2025-02-14,Health,Health Checkup,6520,Net Banking,Need,
+932,2025-02-14,Miscellaneous,Emergency Purchase,4320,Credit Card,Need,Regular expense
+312,2025-02-15,Shopping,Electronics,5650,Cash,Need,Regular expense
+506,2025-02-16,Health,Dental,4410,Credit Card,Want,
+505,2025-02-18,Bills,Mobile Recharge,2280,Cash,Want,One-time purchase
+132,2025-02-20,Travel,Travel Food,960,Credit Card,Need,Regular expense
+269,2025-02-21,Food,Bakery,350,Net Banking,Want,
+537,2025-02-21,Health,Gym,6710,Credit Card,Need,
+272,2025-02-25,Miscellaneous,Bank Fee,9150,Credit Card,Need,Regular expense
+406,2025-02-25,Shopping,Accessories,9760,Cash,Need,Regular expense
+626,2025-02-25,Entertainment,Games,3720,Credit Card,Want,Regular expense
+850,2025-02-26,Transport,Bus,2770,UPI,Need,One-time purchase
+164,2025-02-27,Shopping,Household Items,7060,Net Banking,Want,
+349,2025-03-01,Entertainment,Event,4640,Net Banking,Want,One-time purchase
+696,2025-03-01,Food,Cafe,2400,Net Banking,Want,
+717,2025-03-02,Bills,Internet,2130,Cash,Want,
+676,2025-03-05,Food,Restaurant,180,Net Banking,Want,Regular expense
+540,2025-03-06,Transport,Fuel,950,Debit Card,Want,Regular expense
+304,2025-03-07,Personal Care,Grooming,4930,Credit Card,Want,
+171,2025-03-08,Personal Care,Skincare,160,Credit Card,Want,Regular expense
+34,2025-03-09,Education,Stationery,5550,Credit Card,Need,Regular expense
+829,2025-03-11,Travel,Hotel,2630,Debit Card,Need,
+105,2025-03-13,Personal Care,Grooming,3810,Net Banking,Need,
+364,2025-03-13,Shopping,Electronics,6420,Net Banking,Want,
+677,2025-03-16,Entertainment,Games,4620,Credit Card,Want,
+174,2025-03-17,Travel,Flight,18130,Net Banking,Need,
+385,2025-03-17,Miscellaneous,Bank Fee,5590,Cash,Want,One-time purchase
+278,2025-03-20,Health,Gym,490,UPI,Need,
+411,2025-03-22,Health,Supplements,4230,Credit Card,Want,
+205,2025-03-24,Food,Groceries,1210,Net Banking,Want,Regular expense
+120,2025-03-26,Food,Snacks,1380,Credit Card,Want,
+31,2025-03-28,Food,Restaurant,1700,Cash,Need,One-time purchase
+249,2025-03-29,Transport,Bus,1580,Credit Card,Need,
+981,2025-03-31,Travel,Sightseeing,12290,UPI,Want,One-time purchase
+464,2025-04-01,Transport,Metro,2850,UPI,Want,
+732,2025-04-03,Travel,Train Ticket,13810,Cash,Want,
+80,2025-04-05,Health,Doctor Visit,2160,Credit Card,Need,
+781,2025-04-05,Transport,Auto,140,Net Banking,Want,One-time purchase
+137,2025-04-10,Transport,Bus,2140,Credit Card,Need,
+725,2025-04-11,Health,Supplements,5440,Net Banking,Want,
+265,2025-04-12,Bills,Internet,5390,Cash,Need,One-time purchase
+111,2025-04-13,Shopping,Electronics,3180,Net Banking,Need,Regular expense
+399,2025-04-13,Transport,Auto,990,Net Banking,Want,
+412,2025-04-13,Food,Cafe,1480,UPI,Want,One-time purchase
+305,2025-04-17,Education,Software,690,Credit Card,Need,
+929,2025-04-20,Shopping,Gifts,4670,Credit Card,Want,Regular expense
+735,2025-04-25,Food,Restaurant,1520,Net Banking,Want,
+912,2025-04-28,Personal Care,Skincare,4570,Net Banking,Want,
+36,2025-05-01,Education,Stationery,1910,Debit Card,Want,Regular expense
+319,2025-05-03,Miscellaneous,Repair,9040,Cash,Want,
+614,2025-05-03,Personal Care,Haircut,3710,Credit Card,Need,
+691,2025-05-03,Personal Care,Skincare,3920,Credit Card,Need,One-time purchase
+25,2025-05-05,Shopping,Shoes,6460,Net Banking,Want,Regular expense
+539,2025-05-05,Education,Workshop,1570,Cash,Need,One-time purchase
+578,2025-05-08,Travel,Hotel,9930,Credit Card,Want,
+892,2025-05-08,Shopping,Household Items,6710,Debit Card,Need,Regular expense
+749,2025-05-11,Bills,Cloud Storage,3910,Cash,Want,One-time purchase
+332,2025-05-12,Transport,Bus,380,UPI,Need,One-time purchase
+408,2025-05-12,Personal Care,Haircut,1460,Cash,Need,
+971,2025-05-12,Entertainment,Books,720,Debit Card,Want,
+974,2025-05-12,Education,Stationery,630,Debit Card,Need,
+344,2025-05-13,Entertainment,Concert,240,Debit Card,Want,
+8,2025-05-14,Transport,Fuel,2850,Credit Card,Need,Regular expense
+942,2025-05-15,Personal Care,Skincare,3600,Cash,Need,
+662,2025-05-16,Shopping,Gifts,450,Cash,Need,One-time purchase
+181,2025-05-17,Shopping,Clothes,620,Credit Card,Want,
+504,2025-05-17,Miscellaneous,Bank Fee,6520,Cash,Want,
+54,2025-05-19,Miscellaneous,Repair,3690,Credit Card,Want,Regular expense
+524,2025-05-19,Personal Care,Toiletries,4280,Net Banking,Need,
+544,2025-05-19,Education,Online Course,4850,Cash,Want,One-time purchase
+739,2025-05-20,Education,Online Course,8980,UPI,Need,
+863,2025-05-20,Miscellaneous,Bank Fee,7160,Debit Card,Need,
+470,2025-05-21,Health,Dental,1520,Debit Card,Need,
+522,2025-05-23,Miscellaneous,Other,6740,Credit Card,Want,
+434,2025-05-24,Bills,Cloud Storage,5020,UPI,Want,One-time purchase
+503,2025-05-25,Education,Workshop,2840,UPI,Need,One-time purchase
+547,2025-05-26,Education,Online Course,6410,Credit Card,Need,
+834,2025-05-26,Health,Doctor Visit,4430,Net Banking,Want,
+564,2025-05-29,Miscellaneous,Donation,2380,UPI,Want,
+682,2025-05-30,Personal Care,Skincare,2360,Net Banking,Need,
+898,2025-05-30,Transport,Taxi,1720,Net Banking,Need,One-time purchase
+294,2025-05-31,Education,Online Course,6600,Cash,Want,
+461,2025-05-31,Health,Gym,5260,Credit Card,Need,
+545,2025-05-31,Education,Software,3770,Cash,Want,One-time purchase
+801,2025-05-31,Food,Bakery,1540,Debit Card,Want,
+351,2025-06-01,Transport,Taxi,1310,UPI,Want,One-time purchase
+769,2025-06-03,Health,Supplements,310,Net Banking,Want,
+14,2025-06-05,Entertainment,Concert,4350,Debit Card,Need,
+220,2025-06-09,Transport,Taxi,1050,Net Banking,Need,
+605,2025-06-10,Health,Doctor Visit,2470,Net Banking,Need,
+231,2025-06-12,Personal Care,Salon,1120,UPI,Want,Regular expense
+926,2025-06-12,Health,Dental,480,Credit Card,Need,
+50,2025-06-13,Food,Cafe,1820,Debit Card,Want,
+794,2025-06-14,Travel,Travel Food,7450,Cash,Want,Regular expense
+313,2025-06-18,Education,Stationery,9670,Credit Card,Want,
+986,2025-06-19,Shopping,Shoes,7130,UPI,Need,
+3,2025-06-22,Entertainment,Movie,3240,UPI,Need,
+206,2025-06-22,Shopping,Clothes,6080,UPI,Need,Regular expense
+182,2025-06-23,Travel,Hotel,18680,Credit Card,Want,
+804,2025-06-23,Shopping,Clothes,6010,Net Banking,Want,
+911,2025-06-23,Education,Stationery,7220,Cash,Need,One-time purchase
+497,2025-06-24,Health,Doctor Visit,590,Credit Card,Need,
+973,2025-06-25,Food,Cafe,900,Debit Card,Want,One-time purchase
+160,2025-06-27,Transport,Fuel,1420,Credit Card,Want,
+737,2025-06-27,Personal Care,Toiletries,1200,UPI,Want,
+339,2025-06-29,Miscellaneous,Bank Fee,8790,UPI,Want,One-time purchase
+721,2025-06-29,Personal Care,Salon,1020,Net Banking,Need,One-time purchase
+860,2025-06-29,Food,Cafe,800,Net Banking,Need,
+620,2025-07-01,Entertainment,Games,150,Net Banking,Want,One-time purchase
+952,2025-07-01,Health,Supplements,1710,Debit Card,Need,Regular expense
+916,2025-07-02,Education,Software,9920,UPI,Want,One-time purchase
+997,2025-07-10,Miscellaneous,Other,3540,Debit Card,Need,Regular expense
+864,2025-07-13,Transport,Bus,2910,Debit Card,Need,One-time purchase
+125,2025-07-15,Miscellaneous,Donation,4000,Net Banking,Want,One-time purchase
+374,2025-07-16,Entertainment,Streaming Subscription,2170,Credit Card,Want,Regular expense
+890,2025-07-17,Health,Dental,370,Debit Card,Want,
+771,2025-07-18,Education,Online Course,9180,Net Banking,Need,Regular expense
+534,2025-07-20,Travel,Train Ticket,6080,UPI,Want,
+950,2025-07-20,Food,Groceries,1630,Credit Card,Need,
+122,2025-07-22,Bills,Subscription,590,Net Banking,Want,
+963,2025-07-24,Miscellaneous,Bank Fee,8320,UPI,Want,
+85,2025-07-27,Bills,Cloud Storage,320,Net Banking,Want,Regular expense
+702,2025-07-27,Entertainment,Event,3740,Cash,Want,
+766,2025-07-28,Bills,Internet,3050,UPI,Want,
+507,2025-07-29,Miscellaneous,Bank Fee,4380,Debit Card,Need,
+520,2025-08-01,Bills,Electricity,160,Debit Card,Need,Regular expense
+670,2025-08-01,Shopping,Electronics,2850,Debit Card,Need,Regular expense
+699,2025-08-01,Personal Care,Toiletries,3590,Net Banking,Need,
+930,2025-08-01,Bills,Electricity,840,Net Banking,Want,
+482,2025-08-02,Shopping,Clothes,8860,UPI,Need,
+103,2025-08-07,Entertainment,Games,2290,Net Banking,Need,One-time purchase
+831,2025-08-08,Education,Textbooks,5420,Debit Card,Want,
+789,2025-08-11,Miscellaneous,Emergency Purchase,6470,Cash,Want,One-time purchase
+209,2025-08-13,Bills,Mobile Recharge,3780,Credit Card,Need,
+369,2025-08-14,Personal Care,Toiletries,3650,Debit Card,Want,Regular expense
+428,2025-08-14,Personal Care,Toiletries,1440,Cash,Need,Regular expense
+557,2025-08-19,Education,Online Course,3880,Debit Card,Want,
+768,2025-08-21,Miscellaneous,Donation,550,Debit Card,Need,
+383,2025-08-23,Transport,Taxi,1880,Cash,Need,
+778,2025-08-24,Personal Care,Skincare,4720,Net Banking,Want,
+637,2025-08-25,Transport,Bus,340,Cash,Want,
+404,2025-08-26,Health,Dental,2570,Credit Card,Need,Regular expense
+215,2025-08-28,Transport,Auto,710,Net Banking,Want,One-time purchase
+473,2025-08-30,Transport,Fuel,980,Cash,Need,One-time purchase
+643,2025-08-30,Transport,Taxi,2550,Debit Card,Want,
+414,2025-09-01,Food,Food Delivery,290,Cash,Need,Regular expense
+602,2025-09-01,Education,Software,3930,UPI,Need,
+422,2025-09-02,Entertainment,Games,3340,Cash,Want,
+738,2025-09-04,Travel,Flight,2090,Net Banking,Need,
+995,2025-09-04,Personal Care,Grooming,1550,UPI,Need,One-time purchase
+443,2025-09-05,Bills,Internet,5570,Credit Card,Want,
+630,2025-09-05,Bills,Water Bill,4570,Credit Card,Want,Regular expense
+869,2025-09-06,Shopping,Shoes,280,Cash,Want,
+126,2025-09-07,Personal Care,Haircut,880,Debit Card,Need,
+579,2025-09-07,Food,Cafe,1300,Debit Card,Want,
+833,2025-09-07,Entertainment,Event,3750,UPI,Need,
+612,2025-09-09,Personal Care,Toiletries,290,Debit Card,Need,One-time purchase
+71,2025-09-10,Bills,Electricity,5600,Cash,Need,
+97,2025-09-11,Health,Gym,7880,Credit Card,Need,
+684,2025-09-15,Education,Online Course,6970,UPI,Need,
+89,2025-09-16,Health,Pharmacy,530,Cash,Need,
+528,2025-09-16,Personal Care,Toiletries,3340,Credit Card,Need,
+435,2025-09-17,Entertainment,Movie,2290,Debit Card,Need,One-time purchase
+75,2025-09-19,Transport,Auto,390,Credit Card,Want,One-time purchase
+280,2025-09-19,Transport,Auto,2440,UPI,Need,
+509,2025-09-19,Health,Gym,7130,UPI,Need,
+553,2025-09-21,Transport,Metro,1990,Debit Card,Want,Regular expense
+791,2025-09-23,Food,Snacks,950,Credit Card,Want,
+121,2025-09-26,Shopping,Clothes,3140,Net Banking,Need,
+96,2025-09-27,Health,Gym,520,Credit Card,Need,
+638,2025-09-27,Food,Restaurant,2030,UPI,Want,Regular expense
+920,2025-09-27,Miscellaneous,Bank Fee,2850,UPI,Need,
+260,2025-09-28,Food,Bakery,1080,Credit Card,Want,
+291,2025-09-28,Personal Care,Salon,2580,Credit Card,Need,
+365,2025-09-28,Travel,Train Ticket,21630,Cash,Want,
+552,2025-09-28,Education,Exam Fee,3010,Net Banking,Want,
+360,2025-09-30,Miscellaneous,Emergency Purchase,5580,Debit Card,Want,Regular expense
+851,2025-09-30,Shopping,Shoes,3130,Credit Card,Want,
+527,2025-10-03,Shopping,Gifts,8060,UPI,Need,
+653,2025-10-05,Transport,Bus,2390,Cash,Want,
+636,2025-10-11,Entertainment,Concert,4840,Credit Card,Need,
+782,2025-10-11,Personal Care,Haircut,620,Debit Card,Want,Regular expense
+581,2025-10-12,Entertainment,Books,4000,Cash,Need,
+705,2025-10-14,Travel,Sightseeing,18510,Net Banking,Want,Regular expense
+726,2025-10-15,Food,Bakery,1020,Credit Card,Want,One-time purchase
+748,2025-10-15,Education,Textbooks,470,Credit Card,Need,Regular expense
+29,2025-10-16,Travel,Travel Food,7290,Cash,Need,Regular expense
+308,2025-10-16,Transport,Bus,50,UPI,Want,Regular expense
+678,2025-10-17,Personal Care,Grooming,2520,UPI,Need,One-time purchase
+222,2025-10-18,Personal Care,Salon,3590,Debit Card,Need,
+688,2025-10-19,Transport,Train,530,Credit Card,Want,
+870,2025-10-20,Education,Workshop,8040,UPI,Want,
+666,2025-10-21,Health,Health Checkup,4990,Cash,Need,Regular expense
+449,2025-10-31,Travel,Train Ticket,14140,Debit Card,Need,One-time purchase
+871,2025-11-02,Bills,Water Bill,4170,Cash,Want,Regular expense
+9,2025-11-03,Miscellaneous,Emergency Purchase,4120,Net Banking,Want,Regular expense
+680,2025-11-05,Entertainment,Concert,4970,UPI,Want,One-time purchase
+803,2025-11-06,Bills,Mobile Recharge,3870,UPI,Want,
+341,2025-11-07,Food,Cafe,1540,Debit Card,Need,Regular expense
+814,2025-11-08,Bills,Subscription,1440,Debit Card,Need,
+554,2025-11-09,Entertainment,Movie,2770,Debit Card,Want,
+28,2025-11-11,Travel,Train Ticket,12730,Credit Card,Want,
+756,2025-11-12,Education,Textbooks,680,Credit Card,Need,
+883,2025-11-13,Travel,Local Transport,3840,Credit Card,Want,
+436,2025-11-14,Education,Online Course,6430,Net Banking,Need,Regular expense
+359,2025-11-16,Travel,Travel Food,10680,Net Banking,Want,
+565,2025-11-19,Miscellaneous,Other,920,Net Banking,Want,One-time purchase
+454,2025-11-20,Transport,Auto,2240,Cash,Need,
+18,2025-11-21,Education,Stationery,9540,Cash,Want,Regular expense
+992,2025-11-24,Education,Textbooks,7610,UPI,Want,
+720,2025-11-26,Travel,Train Ticket,940,Credit Card,Want,
+646,2025-11-27,Personal Care,Skincare,2900,Cash,Need,
+77,2025-11-28,Entertainment,Concert,3590,Credit Card,Want,
+523,2025-11-28,Bills,Electricity,5740,Cash,Need,Regular expense
+708,2025-12-01,Travel,Travel Food,20720,UPI,Need,
+134,2025-12-03,Health,Gym,8000,Credit Card,Need,
+311,2025-12-03,Education,Exam Fee,2000,Credit Card,Need,
+964,2025-12-03,Food,Bakery,200,Credit Card,Need,
+268,2025-12-04,Entertainment,Streaming Subscription,3640,UPI,Want,
+184,2025-12-09,Entertainment,Streaming Subscription,650,Debit Card,Need,
+905,2025-12-09,Travel,Travel Food,9630,Cash,Want,Regular expense
+248,2025-12-11,Personal Care,Salon,2390,Net Banking,Need,Regular expense
+1000,2025-12-12,Personal Care,Toiletries,1880,Debit Card,Want,Regular expense
+273,2025-12-13,Shopping,Accessories,8300,UPI,Need,
+229,2025-12-16,Travel,Train Ticket,7370,Credit Card,Need,
+102,2025-12-17,Personal Care,Salon,3320,UPI,Need,
+445,2025-12-17,Travel,Local Transport,3830,Cash,Want,
+275,2025-12-18,Health,Supplements,770,Credit Card,Need,
+362,2025-12-19,Entertainment,Event,4650,Credit Card,Want,
+530,2025-12-19,Health,Gym,6750,Cash,Need,One-time purchase
+33,2025-12-21,Entertainment,Books,4680,Cash,Need,
+902,2025-12-21,Entertainment,Games,1560,Net Banking,Want,Regular expense
+155,2025-12-24,Food,Groceries,920,Cash,Want,One-time purchase
+558,2025-12-24,Miscellaneous,Repair,8290,UPI,Want,
+642,2025-12-25,Bills,Internet,1180,Debit Card,Want,Regular expense
+876,2025-12-26,Health,Health Checkup,500,Net Banking,Want,
+307,2025-12-27,Travel,Local Transport,23790,Debit Card,Need,One-time purchase
+659,2025-12-29,Shopping,Household Items,8910,Debit Card,Want,
+716,2025-12-29,Bills,Electricity,4170,UPI,Need,
+170,2025-12-31,Personal Care,Toiletries,4200,Net Banking,Want,
+595,2026-01-01,Food,Bakery,2500,Cash,Need,
+661,2026-01-01,Travel,Flight,10450,Net Banking,Need,Regular expense
+934,2026-01-02,Travel,Train Ticket,5070,Net Banking,Need,
+391,2026-01-03,Personal Care,Skincare,340,Cash,Need,Regular expense
+225,2026-01-05,Transport,Auto,120,Credit Card,Want,
+820,2026-01-07,Bills,Subscription,2860,UPI,Need,
+387,2026-01-09,Bills,Electricity,3220,Credit Card,Need,
+633,2026-01-09,Bills,Internet,3930,Debit Card,Want,Regular expense
+671,2026-01-09,Bills,Internet,180,Cash,Want,
+363,2026-01-12,Personal Care,Salon,2670,Debit Card,Need,
+645,2026-01-12,Personal Care,Grooming,4530,Debit Card,Need,
+754,2026-01-13,Travel,Travel Food,14380,Cash,Need,One-time purchase
+969,2026-01-15,Bills,Water Bill,2860,Debit Card,Want,
+300,2026-01-18,Travel,Local Transport,4770,UPI,Want,
+742,2026-01-20,Food,Groceries,1660,UPI,Need,
+39,2026-01-21,Shopping,Clothes,7400,Cash,Want,One-time purchase
+488,2026-01-22,Education,Software,8280,Net Banking,Need,
+21,2026-01-24,Transport,Metro,1030,Cash,Need,One-time purchase
+543,2026-01-24,Bills,Internet,4200,Credit Card,Need,
+672,2026-01-24,Education,Exam Fee,2290,Net Banking,Need,
+839,2026-01-24,Miscellaneous,Bank Fee,8620,UPI,Need,
+468,2026-01-25,Shopping,Electronics,630,Credit Card,Need,
+954,2026-01-26,Personal Care,Skincare,2080,UPI,Need,Regular expense
+979,2026-01-29,Bills,Cloud Storage,2500,Net Banking,Want,
+510,2026-01-30,Entertainment,Movie,4870,Cash,Want,
+993,2026-01-30,Transport,Auto,430,Net Banking,Want,One-time purchase
+440,2026-01-31,Shopping,Accessories,7270,Debit Card,Need,
+807,2026-02-01,Miscellaneous,Donation,7300,UPI,Need,
+439,2026-02-02,Education,Workshop,8780,Net Banking,Need,Regular expense
+481,2026-02-03,Health,Gym,500,UPI,Want,Regular expense
+471,2026-02-05,Transport,Bus,1400,Credit Card,Need,
+604,2026-02-07,Food,Snacks,2080,Cash,Need,
+733,2026-02-08,Bills,Cloud Storage,1870,Net Banking,Need,
+179,2026-02-09,Travel,Train Ticket,24640,Cash,Need,
+189,2026-02-11,Miscellaneous,Bank Fee,5440,Credit Card,Want,Regular expense
+889,2026-02-11,Bills,Cloud Storage,1250,Credit Card,Want,Regular expense
+848,2026-02-12,Bills,Water Bill,1080,Credit Card,Need,
+17,2026-02-16,Food,Cafe,860,Credit Card,Need,Regular expense
+88,2026-02-18,Education,Textbooks,3520,Net Banking,Want,Regular expense
+148,2026-02-19,Entertainment,Books,3970,Debit Card,Want,
+984,2026-02-19,Food,Snacks,230,Credit Card,Need,One-time purchase
+52,2026-02-22,Food,Bakery,330,Cash,Need,
+744,2026-02-22,Shopping,Household Items,350,Net Banking,Want,
+47,2026-02-23,Miscellaneous,Bank Fee,3270,Credit Card,Need,Regular expense
+966,2026-02-23,Education,Workshop,9580,Credit Card,Need,
+478,2026-02-27,Miscellaneous,Other,9400,Credit Card,Need,One-time purchase
+10,2026-03-01,Travel,Travel Food,21510,UPI,Need,
+397,2026-03-02,Health,Dental,3840,Net Banking,Need,One-time purchase
+819,2026-03-02,Bills,Water Bill,5890,Net Banking,Need,
+624,2026-03-04,Transport,Train,530,Cash,Need,
+437,2026-03-05,Travel,Train Ticket,15670,Cash,Need,
+491,2026-03-05,Transport,Metro,2010,Debit Card,Need,
+82,2026-03-06,Shopping,Accessories,5680,Debit Card,Need,
+150,2026-03-06,Personal Care,Skincare,4310,Credit Card,Need,
+448,2026-03-06,Shopping,Clothes,9340,UPI,Want,One-time purchase
+689,2026-03-08,Food,Groceries,710,Debit Card,Want,
+41,2026-03-09,Entertainment,Books,1600,Net Banking,Want,One-time purchase
+713,2026-03-09,Transport,Auto,340,Cash,Want,One-time purchase
+881,2026-03-09,Entertainment,Movie,4690,UPI,Need,
+647,2026-03-16,Education,Workshop,5660,Net Banking,Need,
+698,2026-03-16,Travel,Sightseeing,11370,Credit Card,Need,Regular expense
+40,2026-03-18,Personal Care,Skincare,660,Net Banking,Want,One-time purchase
+811,2026-03-19,Travel,Sightseeing,11450,Net Banking,Want,
+977,2026-03-23,Entertainment,Books,3790,UPI,Want,
+413,2026-03-26,Entertainment,Books,1220,Cash,Need,Regular expense
+7,2026-03-28,Education,Online Course,8780,Debit Card,Want,Regular expense
+582,2026-03-28,Transport,Bus,1060,UPI,Want,
+960,2026-03-28,Health,Gym,5680,Credit Card,Want,One-time purchase
+187,2026-03-29,Miscellaneous,Bank Fee,3310,Credit Card,Want,
+514,2026-03-29,Bills,Electricity,870,UPI,Need,
+951,2026-03-31,Miscellaneous,Emergency Purchase,360,Credit Card,Want,
+896,2026-04-01,Entertainment,Games,4560,Cash,Need,
+418,2026-04-04,Transport,Fuel,2340,Credit Card,Need,
+792,2026-04-04,Education,Software,1170,Debit Card,Want,One-time purchase
+263,2026-04-06,Travel,Flight,10730,Net Banking,Need,
+841,2026-04-07,Personal Care,Haircut,1920,Credit Card,Need,Regular expense
+899,2026-04-09,Transport,Fuel,1110,Debit Card,Want,
+747,2026-04-13,Personal Care,Toiletries,4910,UPI,Want,
+337,2026-04-14,Miscellaneous,Bank Fee,2600,UPI,Want,
+370,2026-04-16,Transport,Bus,580,Credit Card,Need,One-time purchase
+817,2026-04-17,Miscellaneous,Other,5270,Credit Card,Need,
+925,2026-04-18,Miscellaneous,Emergency Purchase,7520,Net Banking,Need,
+44,2026-04-19,Transport,Train,1630,Cash,Want,
+214,2026-04-19,Travel,Train Ticket,8120,Cash,Need,
+274,2026-04-19,Bills,Water Bill,1210,Cash,Need,
+915,2026-04-19,Education,Software,5450,Debit Card,Want,
+858,2026-04-20,Bills,Mobile Recharge,5180,Net Banking,Need,Regular expense
+714,2026-04-21,Entertainment,Movie,3310,Debit Card,Need,
+770,2026-04-21,Health,Dental,3250,UPI,Want,
+254,2026-04-26,Entertainment,Movie,510,Cash,Want,Regular expense
+487,2026-04-26,Food,Snacks,110,UPI,Want,Regular expense
+574,2026-04-27,Food,Restaurant,510,Credit Card,Need,Regular expense
+257,2026-05-02,Personal Care,Haircut,3860,Cash,Need,Regular expense
+417,2026-05-02,Travel,Travel Food,10150,Credit Card,Want,One-time purchase
+131,2026-05-04,Shopping,Accessories,4060,UPI,Want,One-time purchase
+416,2026-05-04,Bills,Cloud Storage,4040,Debit Card,Want,Regular expense
+315,2026-05-05,Shopping,Clothes,6060,UPI,Want,
+967,2026-05-05,Entertainment,Books,2870,Credit Card,Need,Regular expense
+169,2026-05-06,Personal Care,Toiletries,2970,Debit Card,Want,
+830,2026-05-09,Food,Cafe,2190,Cash,Want,
+226,2026-05-10,Food,Snacks,420,Credit Card,Want,
+802,2026-05-11,Travel,Flight,4170,Net Banking,Want,
+861,2026-05-12,Miscellaneous,Other,9740,UPI,Need,
+775,2026-05-14,Education,Workshop,380,Credit Card,Need,One-time purchase
+550,2026-05-15,Entertainment,Movie,3440,Net Banking,Need,
+619,2026-05-15,Travel,Hotel,22370,UPI,Want,
+135,2026-05-18,Personal Care,Skincare,4980,Net Banking,Need,One-time purchase
+230,2026-05-18,Education,Textbooks,3250,Credit Card,Want,Regular expense
+197,2026-05-20,Food,Bakery,800,Net Banking,Need,
+856,2026-05-21,Bills,Internet,4270,Cash,Want,Regular expense
+188,2026-05-23,Personal Care,Skincare,2800,Credit Card,Want,
+583,2026-05-23,Food,Bakery,960,Credit Card,Want,Regular expense
+785,2026-05-23,Health,Gym,7860,UPI,Want,One-time purchase
+192,2026-05-26,Entertainment,Movie,4790,Cash,Want,
+106,2026-05-27,Personal Care,Skincare,3830,Cash,Need,One-time purchase
+990,2026-06-03,Food,Snacks,2360,Credit Card,Want,
+888,2026-06-04,Health,Health Checkup,5010,Credit Card,Need,
+983,2026-06-04,Shopping,Shoes,3550,Net Banking,Need,
+994,2026-06-09,Transport,Train,510,UPI,Want,
+358,2026-06-13,Travel,Travel Food,2900,Credit Card,Want,One-time purchase
+165,2026-06-16,Personal Care,Toiletries,4760,Net Banking,Want,
+939,2026-06-16,Miscellaneous,Donation,2100,Net Banking,Want,
+575,2026-06-20,Personal Care,Skincare,1460,UPI,Need,
+845,2026-06-22,Travel,Flight,7470,UPI,Need,One-time purchase
+2,2026-06-26,Personal Care,Salon,4110,Net Banking,Want,One-time purchase
+167,2026-06-26,Entertainment,Concert,960,Credit Card,Need,Regular expense
+561,2026-06-27,Travel,Sightseeing,23870,Debit Card,Want,
+923,2026-06-27,Transport,Taxi,1640,UPI,Need,Regular expense
+172,2026-06-29,Health,Doctor Visit,5870,Net Banking,Want,
+704,2026-06-29,Food,Restaurant,2000,Cash,Need,One-time purchase
+30,2026-06-30,Health,Supplements,6270,Cash,Need,One-time purchase
